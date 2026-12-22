@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 25px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+main {
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+.skills span {
+    background-color: #e5f5fa;
+    padding: 7px;
+    display: inline-block;
+    margin: 3px;
+    font-size: 13px;
+}
+
+footer {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 25px;
+}
